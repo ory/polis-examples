@@ -1,4 +1,4 @@
-# JavaScript Example Apps powered by BoxyHQ
+# JavaScript Example Apps powered by Ory
 
 This is a collection of example apps that show how to integrate Enterprise SSO and Directory Sync with JavaScript-based web and authentication frameworks.
 
@@ -6,21 +6,21 @@ This is a collection of example apps that show how to integrate Enterprise SSO a
 
 Save hundreds of development hours and integrate SSO to your SaaS app in minutes. Supports SAML & OIDC.
 
-- [AdonisJS](https://github.com/boxyhq/jackson-examples/tree/main/apps/adonisjs)
-- [Auth0](https://github.com/boxyhq/jackson-examples/tree/main/apps/auth0-user-store)
-- [Express.js](https://github.com/boxyhq/jackson-examples/tree/main/apps/express)
-- [Firebase](https://github.com/boxyhq/jackson-examples/tree/main/apps/firebase-user-store)
-- [Hasura + Express.js](https://github.com/boxyhq/jackson-examples/tree/main/apps/hasura-express)
-- [Hasura + Next.js](https://github.com/boxyhq/jackson-examples/tree/main/apps/hasura-nextjs)
-- [Next.js](https://github.com/boxyhq/jackson-examples/tree/main/apps/next-auth)
-- [Reactjs](https://github.com/boxyhq/jackson-examples/tree/main/apps/react)
+- [AdonisJS](https://github.com/ory/polis-examples/tree/main/apps/adonisjs)
+- [Auth0](https://github.com/ory/polis-examples/tree/main/apps/auth0-user-store)
+- [Express.js](https://github.com/ory/polis-examples/tree/main/apps/express)
+- [Firebase](https://github.com/ory/polis-examples/tree/main/apps/firebase-user-store)
+- [Hasura + Express.js](https://github.com/ory/polis-examples/tree/main/apps/hasura-express)
+- [Hasura + Next.js](https://github.com/ory/polis-examples/tree/main/apps/hasura-nextjs)
+- [Next.js](https://github.com/ory/polis-examples/tree/main/apps/next-auth)
+- [Reactjs](https://github.com/ory/polis-examples/tree/main/apps/react)
 
 ## Directory Sync (SCIM)
 
 One simple integration to automate user and group provisioning. Supports SCIM 2.0 protocol for most major providers.
 
-- [Next.js NPM Embedded](https://github.com/boxyhq/jackson-examples/tree/main/apps/directory-sync-embedded)
-- [Next.js](https://github.com/boxyhq/jackson-examples/tree/main/apps/directory-sync)
+- [Next.js NPM Embedded](https://github.com/ory/polis-examples/tree/main/apps/directory-sync-embedded)
+- [Next.js](https://github.com/ory/polis-examples/tree/main/apps/directory-sync)
 
 ## Running examples
 
@@ -41,10 +41,6 @@ Please try to create bug reports that are:
 
 ## Community
 
-- [Discord](https://discord.gg/uyb7pYt4Pa) (For live discussion with the Open-Source Community and BoxyHQ team)
-- [Twitter](https://twitter.com/BoxyHQ) (Follow us)
-- [GitHub Issues](https://github.com/boxyhq/jackson-examples/issues) (Bug reports, Contributions)
-
-## License
-
-[Apache 2.0 License](https://github.com/boxyhq/jackson/blob/main/LICENSE)
+- [Ory Community Chat](https://slack.ory.sh/) (For live discussion with the Open-Source Community and Ory team)
+- [Twitter](https://twitter.com/OryCorp) (Follow us)
+- [GitHub Issues](https://github.com/ory/polis-examples/issues) (Bug reports, Contributions)
